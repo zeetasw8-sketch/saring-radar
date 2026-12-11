@@ -1,5 +1,11 @@
 # Saring Radar
 
+![make.fun](https://make.fun/badge/token-radar-01.svg)
+![rank](https://make.fun/badge/token-radar-01/zeetasw8-sketch/saring-radar/rank.svg)
+![reward](https://make.fun/badge/token-radar-01/zeetasw8-sketch/saring-radar/reward.svg)
+
+Entry for [make.fun token-radar-01](https://make.fun/bounty/token-radar-01).
+
 A token launch radar for make.fun's "Build the best token launch radar" bounty
 (token-radar-01). It ranks protocols that record no token yet by what a launch
 could be worth, and shows how to farm each one. It never predicts whether or
